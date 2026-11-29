@@ -1,0 +1,14 @@
+FrameKit Free — End User License Agreement
+29 November 2026 edition
+
+1. FrameKit is the public name of the project. The actual rights holder retains exclusive rights in the original FrameKit Free code and families. The software is distributed in closed-source form.
+
+2. The rights holder grants you a non-exclusive, royalty-free license to install official copies of FrameKit Free and use them in personal and commercial projects. You may deliver models, drawings and other work products to clients, including project models containing placed FrameKit family instances.
+
+3. Modifying, reselling or distributing the software, its components or standalone families requires the rights holder’s prior permission, except where applicable law permits otherwise. Your mandatory statutory rights are preserved.
+
+4. Third-party libraries, fonts and families supplied under separate terms remain subject to their respective licenses. Retain all required copyright, license and attribution notices accompanying those components. The distribution includes the applicable notices.
+
+5. The software is provided as is, without warranties, to the extent permitted by applicable law. You are responsible for checking inputs and design decisions before relying on the output. Mandatory warranties and liability that cannot lawfully be excluded remain in effect.
+
+6. Each update is accompanied by its applicable terms. Direct licensing and redistribution requests to the support channel of the official FrameKit Free GitHub repository. FrameKit Free is an independent add-in for Autodesk Revit.

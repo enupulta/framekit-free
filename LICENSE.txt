@@ -1,7 +1,3 @@
-FrameKit Free is proprietary software. All rights reserved by the respective rights holders.
-This repository provides documentation and support. Terms for use of the plugin will accompany its installer.
-Third-party components retain their own notices and licenses.
+FrameKit Free — проприетарная программа. FrameKit — публичное обозначение проекта. Исключительные права сохраняются за фактическим правообладателем. Бесплатные условия использования описаны в EULA-RU.txt и EULA-EN.txt. Сторонние компоненты распространяются по своим лицензиям.
 
-FrameKit Free — проприетарная программа. Права принадлежат соответствующим правообладателям.
-В репозитории размещаются документация и материалы поддержки. Условия использования плагина будут приложены к установщику.
-На сторонние компоненты распространяются их собственные лицензии.
+FrameKit Free is proprietary software. FrameKit is the public project name. Exclusive rights remain with the actual rights holder. See EULA-RU.txt and EULA-EN.txt for the terms of free use. Third-party components retain their own licenses.
