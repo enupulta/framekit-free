@@ -10,6 +10,10 @@ FrameKit Free is a free edition for designing timber wall framing. Its planned s
 
 T-joint editor. The test fixture shows wall B running through the joint and blocks spaced 590 mm apart. Captured from the Free browser test.
 
+![FrameKit Free · Revit 2025.1](images/planned-workspaces.png)
+
+The Floors, Assemblies and Cutting tabs show an “In development” message. Returning to Framing preserves the current view. This screenshot shows the Cutting tab in the embedded WebView2 control in Revit 2025.1 using a sample project.
+
 ## Getting started
 
 1. In Revit, open About and compare the full build number with the release's compatibility table.
