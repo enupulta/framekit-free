@@ -6,6 +6,10 @@ FrameKit Free is a free edition for designing timber wall framing. Its planned s
 
 **The first installer is in preparation.** Check the [compatibility table](COMPATIBILITY.md) before downloading an installer from [GitHub Releases](https://github.com/enupulta/framekit-free/releases).
 
+![FrameKit Free](images/joint.png)
+
+T-joint editor. The test fixture shows wall B running through the joint and blocks spaced 590 mm apart. Captured from the Free browser test.
+
 ## Getting started
 
 1. In Revit, open About and compare the full build number with the release's compatibility table.
