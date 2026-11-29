@@ -14,10 +14,8 @@ T-joint editor. The test fixture shows wall B running through the joint and bloc
 
 The Floors, Assemblies and Cutting tabs show an “In development” message. Returning to Framing preserves the current view. This screenshot shows the Cutting tab in the embedded WebView2 control in Revit 2025.1 using a sample project.
 
-## Getting started
+## Installation and limitations
 
-1. In Revit, open About and compare the full build number with the release's compatibility table.
-2. Download Setup.exe and SHA256SUMS.txt from that release. Use `Get-FileHash -Algorithm SHA256 .\filename.exe` in PowerShell to check the installer.
-3. Close Revit, run Setup, and select the matching Revit version. Open a copy of a project, select walls and review the framing preview before applying changes.
+Documentation is available while the first public release is in preparation. [Installation and removal](INSTALL.md) · [Internal build limitations](LIMITATIONS.md).
 
 [Support](SUPPORT.md) · [Security](SECURITY.md) · [Copyright](LICENSE.txt) · [End User License Agreement](EULA-EN.txt)
